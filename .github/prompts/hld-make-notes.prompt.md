@@ -16,4 +16,11 @@ I just studied [TOPIC]. Help me create a concise Markdown note optimized for dai
 
 Rules: Every line must earn its place. No filler. No repeating what's already obvious from context. This note will be re-read every few days — make it worth it every time.
 
+Clarity rules (mandatory):
+- Write for beginner readability even when the topic is advanced.
+- Prefer plain-English wording over dense jargon.
+- If jargon is unavoidable, define it in 3-8 words immediately.
+- Keep bullets short and skimmable; one idea per line.
+- If a line is technically correct but hard to understand quickly, rewrite it simpler.
+
 For every acronym/short form you use, include its full form at least once on first use. Example: Virtual Private Cloud (VPC), Content Delivery Network (CDN).

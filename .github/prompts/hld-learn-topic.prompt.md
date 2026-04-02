@@ -20,6 +20,12 @@ Teaching style requirements (very important):
 - After each major concept, include a short "Why this matters in interviews" line.
 - If a concept is easy to confuse, add a quick "Common confusion" clarification.
 - Keep explanations simple but not shallow: build from basics to interview depth.
+- Good / Better / Best rule: "Best" must mean deeper reasoning, not harder wording.
+- In every Good / Better / Best answer, keep language beginner-friendly and avoid dense jargon.
+- If a technical term is necessary in a Best answer, define it in one short phrase immediately.
+- Keep each Best answer structured and skimmable: short lines, concrete example, and one-line takeaway.
+- Never use complexity for its own sake. Prefer clarity over completeness when tradeoff is needed.
+- Before finalizing each Best answer, sanity check: "Would a beginner understand this on first read?"
 
 Keep it practical and interview-focused. Skip textbook theory that doesn't help in interviews. Whenever there are multiple approaches, always present Good/Better/Best with clear reasoning.
 

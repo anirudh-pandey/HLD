@@ -13,6 +13,8 @@ Think of IP like a postal system. IP address = house address, packet = envelope,
 4. TTL decreases every hop; at 0, packet is dropped (prevents infinite loops).
 5. Destination host receives packet and hands payload to TCP/User Datagram Protocol (UDP) based on protocol field.
 
+TTL and `traceroute` example: when you run `traceroute google.com`, the tool sends probe packets with TTL=1, then TTL=2, then TTL=3, and so on. The router where TTL becomes 0 drops that packet and returns an Internet Control Message Protocol (ICMP) "Time Exceeded" reply. Each reply reveals one hop, so you see the full path router-by-router.
+
 Analogy: relay race. Each router runs one leg and hands the baton (packet) to the next runner.
 
 ## Key Variants with When to Use
